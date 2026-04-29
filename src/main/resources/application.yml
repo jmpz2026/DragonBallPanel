@@ -1,0 +1,42 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: DragonBallPanel
+
+  datasource:
+    url: jdbc:h2:file:./data/DragonBallPanel
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+
+  h2:
+    console:
+      enabled: true
+
+  sql:
+    init:
+      mode: always
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+    defer-datasource-initialization: true
+
+    properties:
+      hibernate:
+        format-sql: true
+
+logging:
+  level:
+    org.springframework: INFO
+    com.myapp: DEBUG
+
+security:
+  jwt:
+    secret-key: ZVg2/9cXlngDXVMP7YgS+pFSUq3SXQM/UxQ37qbNZbo=
+    token-expiration: 600000
