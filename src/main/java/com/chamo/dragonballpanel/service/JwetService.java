@@ -22,13 +22,13 @@ public class JwetService {
     /**
      * Llave para generar firma jwt
      */
-    @Value("security.jwt.secret-key")
+    @Value("${security.jwt.secret-key}")
     private String secretKey;
 
     /**
      * Tiempo en el que expira el token (ms)
      */
-    @Value("security.jwt.secret-key")
+    @Value("${security.jwt.secret-key}")
     private String tokenExpiration;
 
     /**
